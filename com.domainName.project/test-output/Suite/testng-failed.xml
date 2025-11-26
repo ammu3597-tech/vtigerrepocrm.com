@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="4" parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="4" parallel="tests" name="createOrgTest(failed)">
+    <parameter name="Browser" value="FireFox"/>
+    <classes>
+      <class name="com.crmApplication.Createorganizations">
+        <methods>
+          <include name="configAF"/>
+          <include name="configBM"/>
+          <include name="configBC"/>
+          <include name="configBS"/>
+          <include name="confifAS"/>
+          <include name="configAc"/>
+          <include name="createOrgwithindustryTest"/>
+        </methods>
+      </class> <!-- com.crmApplication.Createorganizations -->
+    </classes>
+  </test> <!-- createOrgTest(failed) -->
+</suite> <!-- Failed suite [Suite] -->

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="1" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-18T15:44:58 IST" name="Default suite" finished-at="2025-11-18T15:46:44 IST" duration-ms="105977">
+    <groups>
+    </groups>
+    <test started-at="2025-11-18T15:44:58 IST" name="Default test" finished-at="2025-11-18T15:46:44 IST" duration-ms="105977">
+      <class name="com.crmApplication.RetryAnalyzer">
+        <test-method is-config="true" signature="configBS()[pri:0, instance:com.crmApplication.RetryAnalyzer@3eb738bb]" started-at="2025-11-18T15:44:53 IST" name="configBS" finished-at="2025-11-18T15:44:58 IST" duration-ms="5507" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBS -->
+        <test-method is-config="true" signature="configBC()[pri:0, instance:com.crmApplication.RetryAnalyzer@3eb738bb]" started-at="2025-11-18T15:44:58 IST" name="configBC" finished-at="2025-11-18T15:45:28 IST" duration-ms="30133" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.crmApplication.RetryAnalyzer@3eb738bb]" started-at="2025-11-18T15:45:29 IST" name="configBM" finished-at="2025-11-18T15:46:05 IST" duration-ms="36668" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="CreateInvoiceTest()[pri:0, instance:com.crmApplication.RetryAnalyzer@3eb738bb]" started-at="2025-11-18T15:46:05 IST" name="CreateInvoiceTest" finished-at="2025-11-18T15:46:06 IST" duration-ms="484" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [Login] but found [Admin123@ Administrator1 - Home - vtiger CRM 5 - Commercial Open Source CRM]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [Login] but found [Admin123@ Administrator1 - Home - vtiger CRM 5 - Commercial Open Source CRM]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at com.crmApplication.RetryAnalyzer.CreateInvoiceTest(RetryAnalyzer.java:11)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateInvoiceTest -->
+        <test-method is-config="true" signature="configAF()[pri:0, instance:com.crmApplication.RetryAnalyzer@3eb738bb]" started-at="2025-11-18T15:46:06 IST" name="configAF" finished-at="2025-11-18T15:46:08 IST" duration-ms="2513" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAF -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.crmApplication.RetryAnalyzer@3eb738bb]" started-at="2025-11-18T15:46:08 IST" name="configBM" finished-at="2025-11-18T15:46:11 IST" duration-ms="2456" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="CreateTest()[pri:0, instance:com.crmApplication.RetryAnalyzer@3eb738bb]" started-at="2025-11-18T15:46:11 IST" name="CreateTest" finished-at="2025-11-18T15:46:11 IST" duration-ms="17" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateTest -->
+        <test-method is-config="true" signature="configAF()[pri:0, instance:com.crmApplication.RetryAnalyzer@3eb738bb]" started-at="2025-11-18T15:46:11 IST" name="configAF" finished-at="2025-11-18T15:46:39 IST" duration-ms="28447" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAF -->
+        <test-method is-config="true" signature="configAc()[pri:0, instance:com.crmApplication.RetryAnalyzer@3eb738bb]" started-at="2025-11-18T15:46:39 IST" name="configAc" finished-at="2025-11-18T15:46:44 IST" duration-ms="4818" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAc -->
+        <test-method is-config="true" signature="confifAS()[pri:0, instance:com.crmApplication.RetryAnalyzer@3eb738bb]" started-at="2025-11-18T15:46:45 IST" name="confifAS" finished-at="2025-11-18T15:46:45 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- confifAS -->
+      </class> <!-- com.crmApplication.RetryAnalyzer -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
